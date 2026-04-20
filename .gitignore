@@ -1,0 +1,145 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Virtual Environment
+.virtualenv
+.venv
+venv
+env
+VENV
+
+# IDE та редактори
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.desktop.ini
+Thumbs.db
+*.sublime-*
+.project
+.classpath
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Файли даних (CSV, Excel тощо)
+*.csv
+*.xlsx
+*.xls
+*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Логи та тимчасові файли
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.cache
+
+# Файли звітів (якщо генеруються програмою)
+звіт*.txt
+report*.txt
+output*.txt
+
+# Файли з даними, створені програмою
+education.csv
+students_data.csv
+grades.csv
+products.csv
+fishing_log.csv
+
+# Конфігураційні файли
+config.ini
+.env
+*.cfg
+
+# Архіви
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Документація (якщо генерується автоматично)
+docs/_build/
+site/
+
+# Файли з тестовими даними
+test_*.csv
+temp_*.csv
+*_temp.csv
+
+# Файли зображень (якщо генеруються)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Файли резервних копій
+backup/
+backups/
+*.backup
+
+# Файли специфічні для ОС
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Файли пакетів та залежностей
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Файли дистрибуції
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Файли звітів про помилки
+error_logs/
+crash_dumps/
+
+# Файли з паролями або конфіденційною інформацією
+secrets.py
+config_secret.py
+*.key
+*.pem
+*.crt
